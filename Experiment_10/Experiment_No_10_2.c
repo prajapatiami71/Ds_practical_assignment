@@ -9,7 +9,7 @@ void main()
     int roll;
     float marks;
 
-    clrscr();
+
 
     fp=fopen("student.txt","w");
 

@@ -85,8 +85,7 @@ void main()
 {
     int ch;
 
-    clrscr();
-
+  
     do
     {
         printf("\n\n1. Enqueue");

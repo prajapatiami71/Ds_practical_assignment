@@ -6,7 +6,7 @@ void main()
 {
     int a[50], n, i, key, flag=0;
 
-    clrscr();
+    
 
     printf("Enter number of elements: ");
     scanf("%d",&n);

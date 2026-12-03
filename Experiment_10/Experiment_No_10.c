@@ -61,7 +61,7 @@ void main()
 {
     int ch;
 
-    clrscr();
+    
 
     initialize();
 

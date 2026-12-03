@@ -41,7 +41,7 @@ void main()
 {
     int a[50], n, i;
 
-    clrscr();
+    
 
     printf("Enter number of elements: ");
     scanf("%d",&n);

@@ -187,7 +187,7 @@ void main()
 {
     int ch;
 
-    clrscr();
+
 
     do
     {
