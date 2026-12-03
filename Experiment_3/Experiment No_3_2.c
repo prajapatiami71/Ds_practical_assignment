@@ -1,6 +1,5 @@
 
 #include<stdio.h>
-#include<conio.h>
 #include<stdlib.h>
 
 struct node
@@ -15,10 +14,20 @@ void push()
 {
     struct node *newnode;
 
-    newnode = (struct node*)malloc(sizeof(struct node));
+    newnode = malloc(sizeof(struct node));
+    if(newnode == NULL)
+    {
+        printf("\nMemory allocation failed.");
+        return;
+    }
 
     printf("Enter data: ");
-    scanf("%d",&newnode->data);
+    if(scanf("%d",&newnode->data) != 1)
+    {
+        printf("\nInvalid input.");
+        free(newnode);
+        return;
+    }
 
     newnode->next = top;
     top = newnode;
@@ -65,11 +74,9 @@ void display()
     }
 }
 
-void main()
+int main()
 {
     int ch;
-
-    clrscr();
 
     do
     {
@@ -100,5 +107,5 @@ void main()
 
     }while(ch != 4);
 
-    getch();
+    return 0;
 }
