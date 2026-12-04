@@ -1,5 +1,4 @@
-#include<iostream.h>
-#include<conio.h>
+#include <stdio.h>
 
 int a[10][10], visited[10], n;
 
@@ -7,7 +6,7 @@ void DFS(int v)
 {
     int i;
     visited[v] = 1;
-    cout<<v<<" ";
+    printf("%d ", v);
 
     for(i=0; i<n; i++)
     {
@@ -32,7 +31,7 @@ void BFS(int v)
     while(front < rear)
     {
         v = queue[front++];
-        cout<<v<<" ";
+        printf("%d ", v);
 
         for(i=0; i<n; i++)
         {
@@ -45,36 +44,48 @@ void BFS(int v)
     }
 }
 
-void main()
+int main(void)
 {
     int i, j, start;
 
-    clrscr();
 
-    cout<<"Enter number of vertices: ";
-    cin>>n;
+    printf("Enter number of vertices: ");
+    if (scanf("%d", &n) != 1 || n < 1 || n > 10)
+    {
+        printf("Number of vertices must be between 1 and 10.\n");
+        return 1;
+    }
 
-    cout<<"Enter adjacency matrix:\n";
+    printf("Enter adjacency matrix:\n");
 
     for(i=0; i<n; i++)
     {
         for(j=0; j<n; j++)
         {
-            cin>>a[i][j];
+            if (scanf("%1d", &a[i][j]) != 1 || (a[i][j] != 0 && a[i][j] != 1))
+            {
+                printf("Invalid adjacency matrix. Enter only 0s and 1s.\n");
+                return 1;
+            }
         }
     }
 
-    cout<<"Enter starting vertex: ";
-    cin>>start;
+    printf("Enter starting vertex (0 to %d): ", n - 1);
+    if (scanf("%d", &start) != 1 || start < 0 || start >= n)
+    {
+        printf("Starting vertex must be between 0 and %d.\n", n - 1);
+        return 1;
+    }
 
     for(i=0; i<n; i++)
         visited[i] = 0;
 
-    cout<<"\nDFS Traversal: ";
+    printf("\nDFS Traversal: ");
     DFS(start);
 
-    cout<<"\nBFS Traversal: ";
+    printf("\nBFS Traversal: ");
     BFS(start);
 
-    getch();
+    printf("\n");
+    return 0;
 }
