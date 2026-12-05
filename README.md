@@ -1,28 +1,28 @@
 # Data Structures Practical Assignments
 
-This repository contains C programs for data structure practicals.
+This repository contains C programs for Data Structures practical assignments.
 
-## Branch structure
+## Repository Structure
 
-```text
-main
-└── dev
-    ├── feature1
-    │   └── Practical 1
-    ├── feature2
-    │   └── Practical 2
-    └── feature3
-        └── Practical 3
-```
+- Experiment_3
+- Experiment_4
+- Experiment_5
+- Experiment_6
+- Experiment_7
+- Experiment_8
+- Experiment_9
+- Experiment_10
 
-- `main` is the stable branch.
-- `dev` is used for development and integration.
-- Each feature branch contains work for one practical.
+## Branch Structure
 
-## Practical programs
+- main - Stable branch containing assignment files.
+- dev - Development and integration branch.
+- feature/* - Branches for individual practical work.
 
-| Practical | Topic | Source file |
-|---|---|---|
-| 1 | Singly linked list | `Experiment_3/Experiment_No_3.c` |
-| 2 | Stack using a linked list | `Experiment_3/Experiment_No_3_2.c` |
-| 3 | Circular linked list | `Experiment_3/practical3.c` |
+## Programming Language
+
+- C
+
+## Practical Assignments
+
+The repository contains practical programs organized into Experiment_3 through Experiment_10.
